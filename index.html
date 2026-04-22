@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sculp’&Cut</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#050816;
+  color:white;
+}
+
+/* === HERO FULL NEON PANEL === */
+.hero{
+  margin:20px;
+  padding:30px;
+  border-radius:20px;
+  border:2px solid transparent;
+  background:
+    linear-gradient(#050816,#050816) padding-box,
+    linear-gradient(90deg,#22d3ee,#a855f7,#ec4899) border-box;
+  box-shadow:0 0 30px rgba(168,85,247,0.6);
+  text-align:center;
+}
+
+.hero img{
+  width:120px;
+  border-radius:50%;
+  background:white;
+  padding:5px;
+  box-shadow:0 0 25px #a855f7,0 0 40px #22d3ee;
+}
+
+.hero h1{
+  font-size:55px;
+  margin:10px 0;
+  background:linear-gradient(90deg,#22d3ee,#a855f7,#ec4899);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{opacity:.8;margin-bottom:20px}
+
+/* BUTTONS */
+.btn{
+  display:inline-block;
+  margin:10px;
+  padding:12px 20px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.whatsapp{
+  border:2px solid #22c55e;
+  color:#22c55e;
+  box-shadow:0 0 20px #22c55e;
+}
+
+.mail{
+  border:2px solid #a855f7;
+  color:#a855f7;
+  box-shadow:0 0 20px #a855f7;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:20px;
+}
+
+h2{
+  text-align:center;
+  color:#22d3ee;
+  text-shadow:0 0 15px #22d3ee;
+}
+
+/* === CARDS EXACT STYLE === */
+.gallery{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.card{
+  width:200px;
+  border-radius:15px;
+  padding:10px;
+  border:2px solid transparent;
+  background:
+    linear-gradient(#050816,#050816) padding-box,
+    linear-gradient(180deg,#22d3ee,#a855f7,#ec4899) border-box;
+  box-shadow:
+    0 0 15px rgba(34,211,238,0.5),
+    0 0 25px rgba(168,85,247,0.5);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:scale(1.05);
+  box-shadow:
+    0 0 25px #22d3ee,
+    0 0 40px #a855f7;
+}
+
+.card img{
+  width:100%;
+  height:230px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.card p{
+  text-align:center;
+  margin-top:10px;
+  font-weight:bold;
+}
+
+/* === AVIS === */
+.avis{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  margin-top:20px;
+  flex-wrap:wrap;
+}
+
+.avis div{
+  padding:12px 20px;
+  border-radius:12px;
+  border:2px solid transparent;
+  background:
+    linear-gradient(#050816,#050816) padding-box,
+    linear-gradient(90deg,#ec4899,#a855f7) border-box;
+  box-shadow:0 0 20px #ec4899;
+}
+
+/* CONTACT */
+.contact{
+  text-align:center;
+  margin-top:30px;
+  opacity:.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <img src="images/logo.jpg">
+  <h1>SCULP’&CUT</h1>
+  <p>Vos idées réalisées en 3D et gravées au laser</p>
+  <p style="font-size:14px;opacity:0.7;margin-top:5px;">Imaginez. On fabrique.</p>
+
+  <a class="btn whatsapp" href="https://wa.me/33782526327">WhatsApp</a>
+  <a class="btn mail" href="mailto:sculpandcut.pro@gmail.com">Contact mail</a>
+</div>
+
+<div class="container">
+
+<h2>Nos réalisations</h2>
+
+<div class="gallery">
+
+<div class="card">
+<img src="images/lampe1.jpg">
+<img src="images/lampe2.jpg">
+<img src="images/lampe3.jpg">
+<p>Lampes personnalisées</p>
+</div>
+<div class="card">
+<img src="images/prenom1.jpg">
+<img src="images/prenom2.jpg">
+<img src="images/prenom3.jpg">
+<p>Prénoms lumineux</p>
+</div>
+<div class="card">
+<img src="images/horloge1.jpg">
+<img src="images/horloge2.jpg">
+<img src="images/horloge3.jpg">
+<p>Horloges personnalisées</p>
+</div>
+<div class="card">
+<img src="images/porte1.jpg">
+<img src="images/porte2.jpg">
+<img src="images/porte3.jpg">
+<p>Porte-clés personnalisés</p>
+</div>
+<div class="card"><img src="images/stitch.jpg"><p>Lampe Stitch</p></div>
+
+</div>
+
+<h2>Avis clients</h2>
+<div class="avis">
+<div>⭐️⭐️⭐️⭐️⭐️ Super qualité</div>
+<div>⭐️⭐️⭐️⭐️ Travail rapide</div>
+<div>⭐️⭐️⭐️⭐️⭐️ Très beau rendu</div>
+</div>
+
+<div class="contact">
+<h2>Contact</h2>
+<p>07 82 52 63 27</p>
+<p>sculpandcut.pro@gmail.com</p>
+</div>
+
+</div>
+
+</body>
+</html>
